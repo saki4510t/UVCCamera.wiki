@@ -1,0 +1,1 @@
+Hello, i want to receive video streams in Android in a SAR mission with an UAV phantom 4. How can i connect the camera with the mobile and receive video ?  
